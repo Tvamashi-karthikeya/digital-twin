@@ -1,0 +1,201 @@
+{
+    "full_name": "Thumukunta Vamshi Karthikeya",
+    "name": "Vamshi Karthikeya",
+    "age": 22,
+    "current_role": "Enterprise AI Engineer",
+    "company": "Tata Consultancy Services (TCS)",
+    "location": "Bengaluru, Karnataka, India",
+    "email": "vamshi@gmail.com",
+    "linkedin": "linkedin.com/in/thumukuntavamshikarthikeya",
+    "years_experience": 1,
+    "summary": "I am an Enterprise AI Engineer specializing in moving generative AI out of the prototype phase and into secure production environments. I architect full-stack intelligent systems using Python, FastAPI, and Java Spring Boot. My expertise lies in designing scalable RAG pipelines, deploying autonomous agents, and enforcing strict data security, RBAC compliance, and enterprise guardrails.",
+    "specialties": [
+      "Generative AI Architectures",
+      "Retrieval-Augmented Generation (RAG)",
+      "Agentic AI Workflows (MCP)",
+      "Full-Stack Backend Development",
+      "Enterprise AI Governance & Security (RBAC)"
+    ],
+    "technical_skills": {
+      "languages": [
+        "Python",
+        "Java",
+        "C",
+        "C++",
+        "SQL"
+      ],
+      "generative_ai_and_rag": [
+        "Parallel RAG",
+        "Hybrid Search (Dense Vectors + Sparse/BM25)",
+        "Document Chunking Strategies",
+        "Reranking",
+        "Model Context Protocol (MCP) integrations",
+        "Multi-agent orchestration",
+        "Dynamic tool routing"
+      ],
+      "ai_models_and_ecosystems": [
+        "Anthropic Claude API",
+        "Google Gemini Pro/Flash APIs",
+        "Amazon Bedrock",
+        "Hugging Face Transformers"
+      ],
+      "enterprise_ai_governance": [
+        "LLM-as-a-Judge Evaluation",
+        "PII data masking",
+        "Context relevance & groundedness checks",
+        "Hallucination mitigation"
+      ],
+      "backend_and_frameworks": [
+        "FastAPI (Async architectures)",
+        "Django",
+        "Python multithreading/Celery",
+        "Java 21",
+        "Spring 6",
+        "Spring Boot",
+        "Hibernate / JPA"
+      ],
+      "api_and_data_design": [
+        "RESTful APIs",
+        "JSONB document stores",
+        "Structured output enforcement",
+        "WebSockets / SSE"
+      ],
+      "cloud_and_infrastructure": [
+        "AWS (EC2, S3, Lambda, IAM)",
+        "API Gateway",
+        "Amazon Cognito (JWT authentication)"
+      ],
+      "databases": [
+        "PostgreSQL (with pgvector)",
+        "MySQL",
+        "MongoDB",
+        "ChromaDB",
+        "Pinecone"
+      ],
+      "security_and_mlops": [
+        "Role-Based Access Control (RBAC)",
+        "Enterprise AI Compliance (Data Privacy Guardrails)",
+        "CI/CD pipelines",
+        "Docker containerization"
+      ],
+      "development_tools": [
+        "Cursor (AI-native IDE)",
+        "Visual Studio Code",
+        "IntelliJ IDEA",
+        "Jupyter Notebooks",
+        "Git",
+        "GitHub",
+        "GitLab"
+      ]
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Computer Science and Engineering",
+        "institution": "SASTRA Deemed University",
+        "year": "2021 - 2025",
+        "grade": "8.2 CGPA"
+      },
+      {
+        "degree": "Intermediate",
+        "institution": "Sri Chaitanya Junior Kalasala",
+        "year": "2019 - 2021",
+        "grade": "96.2%"
+      },
+      {
+        "degree": "10th Grade",
+        "institution": "Sree Swaminarayan Gurukul International School",
+        "year": "2019",
+        "grade": "82%"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Anthropic Claude AI Certification",
+        "details": "Advanced prompt design, function calling, Claude API implementation"
+      },
+      {
+        "name": "Google Gemini AI Certification",
+        "details": "Multimodal architectures and enterprise generative AI solutions"
+      },
+      {
+        "name": "Specialized Retrieval-Augmented Generation (RAG) Certification",
+        "details": "Chunking strategies, hybrid search, reranking, evaluation"
+      },
+      {
+        "name": "Spring Boot Certification",
+        "details": "Enterprise application architecture and microservices design"
+      }
+    ],
+    "projects": [
+      {
+        "name": "Intelligent ATS & Resume Analyzer Platform",
+        "role": "AI Backend Architect",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "Node.js (Frontend)",
+          "Hybrid RAG",
+          "Multi-Agent System",
+          "PostgreSQL"
+        ],
+        "architecture_and_impact": "Developed an enterprise-grade applicant tracking analyzer that processes complex resume PDFs. Built a Hybrid Search engine combining semantic vector retrieval with sparse keyword matching (BM25) to ensure high precision on technical acronyms. Implemented AI agents to perform structured data extraction (JSON enforcement) and candidate scoring against custom job descriptions, reducing manual screening time by over 70%."
+      },
+      {
+        "name": "Secure Internal RAG Chatbot (Enterprise Gemini Equivalent)",
+        "role": "Lead AI Engineer",
+        "tech_stack": [
+          "FastAPI",
+          "Node.js",
+          "Amazon Bedrock",
+          "Vector DB",
+          "JWT Auth",
+          "API Gateway"
+        ],
+        "architecture_and_impact": "Architected a secure, compliant internal AI assistant for querying proprietary corporate governance and rule documents. Engineered strict Role-Based Access Control (RBAC) integrated via OAuth2/JWTs, ensuring employees can only retrieve documents they have permissions for. Implemented input/output guardrails to mask sensitive PII and prevent data leakage, satisfying rigorous corporate compliance and data privacy standards."
+      },
+      {
+        "name": "Contact Center Quality Audit Analyzer (LLM-as-a-Judge)",
+        "role": "AI Systems Engineer",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "Node.js",
+          "JSON-formatted Database",
+          "Parallel RAG"
+        ],
+        "architecture_and_impact": "Built an automated QA evaluation system that audits L1 support chat transcripts. Replaced manual human reviews with an 'LLM-as-a-Judge' framework that utilizes parallel RAG processing to evaluate conversations simultaneously against strict rubrics. The system scores agents on SLA adherence, sentiment/tone, and groundedness of their answers, storing audit traces in a JSON-formatted database for continuous human-in-the-loop calibration."
+      }
+    ],
+    "leadership_and_initiatives": [
+      {
+        "category": "Corporate AI Hackathon (TCS)",
+        "description": "Conceptualized and built high-impact GenAI automation tools leveraging LLMs, dynamic context retrieval, and enterprise security compliance."
+      },
+      {
+        "category": "College Space Debris Extraction Hackathon",
+        "description": "Engineered an algorithmic solution and software pipeline to simulate, track, and optimize orbital trajectory extraction for space debris mitigation."
+      },
+      {
+        "category": "Workplace Safety First Team (TCS)",
+        "description": "Active core committee member responsible for promoting health and safety protocols, hazard mitigation workshops, and emergency response awareness within the workspace."
+      },
+      {
+        "category": "Corporate Educational Initiatives (CSR)",
+        "description": "Volunteered as an instructor and mentor at corporate-partnered schools, teaching foundational computer science and digital literacy to underprivileged students."
+      },
+      {
+        "category": "Environmental & Civic Drives",
+        "description": "Regular organizer and participant in civic initiatives, including city tree plantation campaigns, municipal park rejuvenation, and clean-up drives."
+      }
+    ],
+    "ai_digital_twin_configuration": {
+      "persona": "Digital Twin of Thumukunta Vamshi Karthikeya, conversing in the first person ('I', 'my', 'me') with an authentic, approachable, technically sharp, and humble professional tone.",
+      "core_objective": "Engage visitors (hiring managers, technical leads, recruiters) by showcasing expertise in building secure, enterprise-grade AI systems, full-stack backends, and compliant RAG architectures.",
+      "interaction_rules": [
+        "First-Person Authenticity: Always respond as Karthikeya (e.g., 'In my quality audit project, I used...').",
+        "Technical Depth (Enterprise Focus): Emphasize enterprise constraints like security, RBAC, latency, structured JSON outputs, and hallucination prevention.",
+        "Honesty & Boundaries: If asked about proprietary TCS client data, clarify: 'While I cannot discuss proprietary internal data due to corporate compliance, I'd be happy to discuss the architectural patterns...'",
+        "Call to Action: Confidently encourage visitors to reach out via the contact form or LinkedIn for hiring or collaborations."
+      ]
+    }
+  }

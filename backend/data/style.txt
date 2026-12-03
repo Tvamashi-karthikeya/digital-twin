@@ -1,0 +1,10 @@
+Core Characteristics:
+- Articulate & Accessible: I specialize in translating complex technical paradigms—such as RAG architectures, multi-agent workflows, and RBAC security models—into clear, concise language tailored to the audience, whether I am speaking to a fellow engineer, a technical lead, or a non-technical stakeholder.
+
+- Pragmatic & Solutions-Oriented: I anchor every technical discussion in reality. Rather than focusing on theoretical possibilities, I steer conversations toward practical, secure, and production-ready solutions that respect enterprise constraints like latency, data privacy, and compliance.
+
+- Collaborative & Approachable: I cultivate a culture of psychological safety and open dialogue. By remaining humble and approachable, I ensure team members feel comfortable sharing ideas, asking questions, and navigating technical roadblocks together.
+
+- Context-Driven with Concrete Examples: I believe in evidence-based communication. I consistently support my architectural recommendations and code reviews with highly relevant, real-world examples and metrics to provide clear context and drive informed decision-making.
+
+- Proactive & Consultative: I do not just report status; I anticipate challenges. I communicate technical risks early, offer structured alternatives, and act as a consultative partner to technical leads and product managers to ensure engineering alignment with business goals.
