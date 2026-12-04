@@ -205,7 +205,8 @@ resource "aws_lambda_permission" "api_gw" {
   source_arn    = "${aws_apigatewayv2_api.main.execution_arn}/*/*"
 }
 
-# CloudFront distribution
+# CloudFront distribution (temporarily commented out pending AWS Support verification)
+/*
 resource "aws_cloudfront_distribution" "main" {
   aliases = local.aliases
   
@@ -257,6 +258,7 @@ resource "aws_cloudfront_distribution" "main" {
     }
   }
 }
+*/
 
 # Optional: Custom domain configuration (only created when use_custom_domain = true)
 data "aws_route53_zone" "root" {
