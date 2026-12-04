@@ -40,6 +40,12 @@ variable "api_throttle_rate_limit" {
   default     = 5
 }
 
+variable "enable_cloudfront" {
+  description = "Create the CloudFront distribution. Leave false until AWS verifies the account for new CloudFront resources."
+  type        = bool
+  default     = false
+}
+
 variable "use_custom_domain" {
   description = "Attach a custom domain to CloudFront"
   type        = bool

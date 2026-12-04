@@ -4,8 +4,13 @@ output "api_gateway_url" {
 }
 
 output "cloudfront_url" {
-  description = "URL of the CloudFront distribution"
-  value       = "https://${aws_cloudfront_distribution.main.domain_name}"
+  description = "URL of the CloudFront distribution, empty when CloudFront is disabled"
+  value       = var.enable_cloudfront ? local.frontend_url : ""
+}
+
+output "frontend_url" {
+  description = "URL of the frontend (CloudFront, or the S3 website when CloudFront is disabled)"
+  value       = local.frontend_url
 }
 
 output "s3_frontend_bucket" {
